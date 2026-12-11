@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<!-- CSC 3302 assignment: Leen Aljammaz personal CV page. -->
+<html lang = "en">
+    <head>
+        <meta charset = "utf-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1">
+        <title>Leen Aljammaz | CV</title>
+        <link rel = "stylesheet" type = "text/css" href = "style.css">
+        <script type = "text/javascript" src = "script.js"></script>
+    </head>
+
+    <body id = "top">
+
+        <!-- Two small buttons in the corner: language and light / dark mode -->
+        <div id = "buttons">
+            <button id = "langBtn" onclick = "changeLanguage()">العربية</button>
+            <button id = "modeBtn" onclick = "changeMode()">Dark</button>
+        </div>
+
+        <!-- Header: name and title -->
+        <header>
+            <h1 id = "t0">LEEN ALJAMMAZ</h1>
+            <p id = "t1">Senior Computer Science Student</p>
+        </header>
+
+        <div id = "page">
+
+            <!-- Contact -->
+            <div class = "card" id = "contact">
+                <div class = "contactItem">
+                    <p class = "label" id = "t2">Email</p>
+                    <p><a href = "mailto:Leenalj@outlook.com" dir = "ltr">Leenalj@outlook.com</a></p>
+                </div>
+                <div class = "contactItem">
+                    <p class = "label" id = "t3">Phone</p>
+                    <p><a href = "tel:+966538877099" dir = "ltr">0538877099</a></p>
+                </div>
+                <div class = "contactItem">
+                    <p class = "label" id = "t4">LinkedIn</p>
+                    <p><a href = "https://www.linkedin.com/in/leen-aljammaz" target = "_blank">Leen Aljammaz</a></p>
+                </div>
+                <div class = "contactItem">
+                    <p class = "label" id = "t5">Location</p>
+                    <p id = "t6">Shaqra, SA</p>
+                </div>
+                <div class = "clear"></div>
+            </div>
+
+            <!-- Left column: profile, education, languages -->
+            <div class = "colLeft">
+
+                <section class = "card" id = "about">
+                    <h2 id = "t7">Profile</h2>
+                    <p id = "t8">Motivated Computer Science student with a strong foundation in technology and a growing interest in various IT fields. I am passionate about technology, eager to learn, and I work well within a team. I am looking for a Co-op training opportunity to gain hands-on industry experience, develop practical skills, and contribute to real-world projects.</p>
+                </section>
+
+                <section class = "card" id = "education">
+                    <h2 id = "t9">Education</h2>
+                    <p class = "bold" id = "t10">Bachelor of Science in Computer Science</p>
+                    <p id = "t11">Shaqra University, Saudi Arabia</p>
+                    <p class = "gray" id = "t12">2024 – present</p>
+                </section>
+
+                <section class = "card" id = "languages">
+                    <h2 id = "t13">Languages</h2>
+                    <p id = "t14">Arabic</p>
+                    <p id = "t15">English</p>
+                </section>
+
+            </div>
+
+            <!-- Right column: skills and projects -->
+            <div class = "colRight">
+
+                <section class = "card" id = "skills">
+                    <h2 id = "t16">Skills</h2>
+                    <button class = "chip" id = "chip0" onclick = "showSkill(0)">Programming</button>
+                    <button class = "chip" id = "chip1" onclick = "showSkill(1)">Web Development</button>
+                    <button class = "chip" id = "chip2" onclick = "showSkill(2)">Databases</button>
+                    <button class = "chip" id = "chip3" onclick = "showSkill(3)">Microsoft Office</button>
+                    <button class = "chip" id = "chip4" onclick = "showSkill(4)">UI/UX Design</button>
+                    <button class = "chip" id = "chip5" onclick = "showSkill(5)">Testing</button>
+                    <button class = "chip" id = "chip6" onclick = "showSkill(6)">Tools</button>
+                    <button class = "chip" id = "chip7" onclick = "showSkill(7)">Soft Skills</button>
+                    <p id = "skillInfo">Click a skill to see details</p>
+                </section>
+
+                <section class = "card" id = "projects">
+                    <h2 id = "t17">Projects</h2>
+
+                    <article>
+                        <h3 id = "t18">Fake Reviews Detection</h3>
+                        <p id = "t19">A web application that classifies English hotel reviews as genuine or fake using machine learning (TF-IDF with Logistic Regression, Naive Bayes and Linear SVM).</p>
+                        <p class = "tags">
+                            <span class = "tag">Python</span>
+                            <span class = "tag">Flask</span>
+                            <span class = "tag">Scikit-learn</span>
+                            <span class = "tag">HTML</span>
+                            <span class = "tag">CSS</span>
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3 id = "t20">Recommendation Planner</h3>
+                        <p id = "t21">A recipe recommendation AI system that suggests the top 3 recipes based on the available ingredients and dietary preferences.</p>
+                        <p class = "tags">
+                            <span class = "tag">Python</span>
+                        </p>
+                    </article>
+                </section>
+
+            </div>
+
+            <div class = "clear"></div>
+
+            <!-- Certificates: click a picture to open it in a new tab -->
+            <section class = "card" id = "certificates">
+                <h2 id = "t22">Certificates</h2>
+                <p class = "center">
+                    <a href = "cisco.jpeg" target = "_blank"><img class = "cert" src = "cisco.jpeg" alt = "HTML Essentials certificate"></a>
+                    <a href = "satr.png" target = "_blank"><img class = "cert" src = "satr.png" alt = "Introduction to HTML certificate"></a>
+                </p>
+                <p class = "gray center" id = "t23">Click a certificate to open it</p>
+            </section>
+
+        </div>
+
+        <footer>
+            <p id = "t24">© 2026 Leen Aljammaz</p>
+        </footer>
+
+        <!-- Arrow that takes you back to the top -->
+        <a href = "#top" id = "toTop">↑</a>
+
+    </body>
+</html>

@@ -1,0 +1,301 @@
+/* Leen Aljammaz - CV
+   Colors: grey-blue background, slate text, light cards.
+   The body gets the class "arabic" and/or "dark" from script.js. */
+
+body {
+    margin: 0px;
+    padding: 50px 0px 20px 0px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #3d4b5f;
+    background-color: #dde2e9;
+}
+
+p {
+    margin: 0px 0px 6px 0px;
+}
+
+a {
+    color: #3d4b5f;
+}
+
+/* ---------- buttons in the corner (language and dark / light) ---------- */
+#buttons {
+    position: fixed;
+    top: 12px;
+    right: 16px;
+    z-index: 5;
+}
+
+#buttons button {
+    margin: 0px 3px;
+    padding: 3px 16px;
+    border: 1px solid #8795a8;
+    border-radius: 20px;
+    background-color: #f4f6f8;
+    color: #3d4b5f;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ---------- header ---------- */
+header {
+    text-align: center;
+    padding: 25px 20px 15px 20px;
+}
+
+h1 {
+    margin: 0px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    font-weight: normal;
+    letter-spacing: 6px;
+}
+
+header p {
+    font-size: 18px;
+    color: #6b7c93;
+}
+
+/* ---------- page and cards ---------- */
+#page {
+    width: 90%;
+    max-width: 960px;
+    margin: 0px auto;
+}
+
+.card {
+    margin-bottom: 20px;
+    padding: 20px 24px 14px 24px;
+    border: 2px solid #f4f6f9;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+h2 {
+    margin: 0px 0px 10px 0px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: normal;
+    color: #2f3b4d;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.gray {
+    color: #6b7c93;
+    font-size: 14px;
+}
+
+.center {
+    text-align: center;
+}
+
+.clear {
+    clear: both;
+}
+
+/* ---------- columns ---------- */
+.colLeft {
+    float: left;
+    width: 38%;
+}
+
+.colRight {
+    float: right;
+    width: 60%;
+}
+
+/* ---------- contact ---------- */
+.contactItem {
+    float: left;
+    width: 25%;
+}
+
+.label {
+    margin: 0px;
+    font-size: 12px;
+    color: #6b7c93;
+}
+
+/* ---------- skills ---------- */
+.chip {
+    float: left;
+    margin: 3px;
+    padding: 4px 14px;
+    border: 1px solid #8795a8;
+    border-radius: 20px;
+    background-color: #f4f6f8;
+    color: #3d4b5f;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.chipOn {
+    background-color: #3d4b5f;
+    color: white;
+}
+
+#skillInfo {
+    clear: both;
+    margin: 0px 0px 6px 0px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background-color: #e6e9ee;
+}
+
+/* ---------- projects ---------- */
+article {
+    margin-bottom: 14px;
+}
+
+h3 {
+    margin: 0px 0px 4px 0px;
+    font-size: 16px;
+    color: #2f3b4d;
+}
+
+.tags {
+    margin-top: 6px;
+}
+
+.tag {
+    margin: 0px 2px;
+    padding: 0px 10px;
+    border: 1px solid #8795a8;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #6b7c93;
+}
+
+/* ---------- certificates ---------- */
+.cert {
+    width: 38%;
+    margin: 6px 1%;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+/* ---------- footer and arrow ---------- */
+footer {
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+    color: #6b7c93;
+}
+
+#toTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    border-radius: 22px;
+    background-color: #3d4b5f;
+    color: white;
+    font-size: 22px;
+    line-height: 44px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* ---------- dark mode ---------- */
+body.dark {
+    background-color: #1d2430;
+    color: #e3e8ef;
+}
+
+.dark #buttons button {
+    border-color: #5d6b80;
+    background-color: #2a3444;
+    color: #e3e8ef;
+}
+
+.dark a {
+    color: #e3e8ef;
+}
+
+.dark .card {
+    border-color: #3a4558;
+    background-color: rgba(255, 255, 255, 0.07);
+}
+
+.dark h1, .dark h2, .dark h3 {
+    color: white;
+}
+
+.dark header p, .dark .label, .dark .gray, .dark .tag, .dark footer {
+    color: #9aa8bb;
+}
+
+.dark .tag {
+    border-color: #5d6b80;
+}
+
+.dark .chip {
+    border-color: #5d6b80;
+    background-color: #2a3444;
+    color: #e3e8ef;
+}
+
+.dark .chipOn {
+    background-color: #dfe6ef;
+    color: #1d2430;
+}
+
+.dark #skillInfo {
+    background-color: #2a3444;
+}
+
+.dark .cert {
+    border-color: #3a4558;
+}
+
+.dark #toTop {
+    background-color: #5d6b80;
+}
+
+/* ---------- Arabic version ---------- */
+.arabic .colLeft {
+    float: right;
+}
+
+.arabic .colRight {
+    float: left;
+}
+
+.arabic .contactItem {
+    float: right;
+}
+
+.arabic .chip {
+    float: right;
+}
+
+.arabic h1 {
+    letter-spacing: 0px;
+}
+
+/* ---------- small screens (phones) ---------- */
+@media (max-width: 800px) {
+    .colLeft, .colRight {
+        float: none;
+        width: 100%;
+    }
+    .contactItem {
+        width: 50%;
+    }
+    .cert {
+        width: 96%;
+    }
+    h1 {
+        font-size: 34px;
+        letter-spacing: 3px;
+    }
+}
